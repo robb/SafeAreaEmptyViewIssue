@@ -24,4 +24,6 @@ HStack {
 }
 ```
 
+![](img/ContentView.png)
+
 FB20916185 (safeAreaInset with EmptyView should not affect safe area)
